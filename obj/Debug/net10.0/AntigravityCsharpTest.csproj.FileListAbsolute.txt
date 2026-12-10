@@ -1,0 +1,14 @@
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\bin\Debug\net10.0\AntigravityCsharpTest.exe
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\bin\Debug\net10.0\AntigravityCsharpTest.deps.json
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\bin\Debug\net10.0\AntigravityCsharpTest.runtimeconfig.json
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\bin\Debug\net10.0\AntigravityCsharpTest.dll
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\bin\Debug\net10.0\AntigravityCsharpTest.pdb
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\AntigravityCsharpTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\AntigravityCsharpTest.AssemblyInfoInputs.cache
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\AntigravityCsharpTest.AssemblyInfo.cs
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\AntigravityCsharpTest.csproj.CoreCompileInputs.cache
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\AntigravityCsharpTest.dll
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\refint\AntigravityCsharpTest.dll
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\AntigravityCsharpTest.pdb
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\AntigravityCsharpTest.genruntimeconfig.cache
+C:\Users\Fuat\OneDrive\المستندات\المشروع الافتراضي\antigravity-csharp-test\obj\Debug\net10.0\ref\AntigravityCsharpTest.dll
